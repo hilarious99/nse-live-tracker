@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Exclude unrelated Excel files in this folder
+CAMARILLA*.xlsx
+
+# Keep the generated tracker workbook
+!NSE_OI_Spurts.xlsx
